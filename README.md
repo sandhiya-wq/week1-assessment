@@ -33,3 +33,35 @@ Project Files
 - high_earners.csv
 - users.json
 - requirements.txt
+
+
+Objectives
+
+1. Perform employee data cleaning and analysis.
+2. Calculate average, highest, and lowest salaries.
+3. Analyze department-wise salary details.
+4. Generate charts using Matplotlib.
+5. Work with CSV and JSON files using Python.
+
+Setup Instructions
+
+1. Install Python on your system.
+
+2. Clone or download this repository.
+
+3. Open the project folder in VS Code.
+
+4. Create and activate a virtual environment:
+   
+   python -m venv .venv
+
+5. Install the required packages:
+   
+   pip install -r requirements.txt
+
+6. Run the Python files:
+   
+   
+python Task1.py
+python Task2.py
+python Task3.py
