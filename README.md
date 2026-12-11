@@ -65,3 +65,12 @@ Setup Instructions
 python Task1.py
 python Task2.py
 python Task3.py
+
+
+## Task 4: Git, Terminal and Notebook
+
+- Created and managed Git branches.
+- Used Git commands through VS Code terminal.
+- Maintained project folder structure.
+- Created and executed Jupyter Notebook.
+- Managed project files using GitHub.
